@@ -93,7 +93,7 @@ services:
 
   # Requests and renews the TLS certificate; the first one on :80, before the edge can serve.
   certbot:
-    image: mirror.gcr.io/certbot/certbot:v3.0.1@sha256:4d8875e85a2af373262914e15c0a149e1985c5bbd05ac433fe4763f465020fcf
+    image: mirror.gcr.io/certbot/certbot:v5.12.1@sha256:413b8d8eecba42541b89c2e0fa9bcc858ac110447371a7f4fd79b789283344dc
     profiles: [tools]
     volumes:
       - /srv/neura/data/letsencrypt:/etc/letsencrypt
